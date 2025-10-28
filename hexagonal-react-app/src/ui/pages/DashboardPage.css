@@ -1,0 +1,75 @@
+.dashboard-page {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+/* FILA 1: Today's Sales + Level Chart */
+.dashboard-row-1 {
+  display: flex;
+  gap: 14px;
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+/* Today's Sales Section - Background container like Figma */
+.dashboard-section {
+  background-color: #212230;
+  border-radius: 10px;
+  padding: 14px;
+  flex: 1;
+  min-width: 504px;
+  max-width: 504px;
+  min-height: 201px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard-section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dashboard-section-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #FFFFFF;
+  margin: 0;
+  line-height: 18px;
+}
+
+.dashboard-section-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  color: #A1A1A1;
+  margin: 0;
+  line-height: 12px;
+}
+
+/* 4 Cards Grid - Horizontal layout with exact spacing */
+.dashboard-stats-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: nowrap;
+}
+
+/* FILA 2: Top Products + Customer Fulfilment */
+.dashboard-row-2 {
+  display: flex;
+  gap: 14px;
+  width: 100%;
+}
+
+/* FILA 3: Earnings + Visitor Insights */
+.dashboard-row-3 {
+  display: flex;
+  gap: 14px;
+  flex-wrap: nowrap;
+  width: 100%;
+}

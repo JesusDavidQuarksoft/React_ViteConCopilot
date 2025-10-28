@@ -1,0 +1,96 @@
+.customer-chart {
+  background-color: #212230;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1;
+  min-width: 406.66px;
+  height: 228px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.customer-chart-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 18px;
+  color: #FFFFFF;
+  margin: 0 0 10px 0;
+}
+
+/* Legend */
+.customer-chart-legend {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.legend-separator {
+  width: 100%;
+  height: 0.5px;
+  background-color: rgba(255, 255, 255, 0.06);
+  margin-bottom: 10px;
+}
+
+.legend-items {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.legend-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+.legend-item:first-child {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend-item:last-child {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.legend-dot-teal {
+  background-color: #A9DFD8;
+}
+
+.legend-dot-pink {
+  background-color: #F2C8ED;
+}
+
+.legend-label {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 12px;
+  color: #A0A0A0;
+}
+
+.legend-value {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 12px;
+  color: #FFFFFF;
+}
+
+.legend-separator-vertical {
+  width: 0.5px;
+  height: 37px;
+  background-color: rgba(255, 255, 255, 0.12);
+}

@@ -1,0 +1,47 @@
+.visitor-chart-container {
+  background-color: #212230;
+  border-radius: 10px;
+  padding: 14px;
+  flex: 1;
+  min-width: 672.75px;
+  height: 247px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.visitor-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.visitor-chart-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #FFFFFF;
+  margin: 0;
+  line-height: 18px;
+}
+
+.visitor-chart-footer {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: auto;
+}
+
+.visitor-chart-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #FCB95A;
+}
+
+.visitor-chart-label {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  color: #A1A1A1;
+}

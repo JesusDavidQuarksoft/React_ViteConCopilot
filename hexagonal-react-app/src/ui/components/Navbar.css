@@ -1,0 +1,262 @@
+/* Variables de colores del Navbar según Figma */
+:root {
+  --navbar-bg: #171821;
+  --navbar-search-bg: #212230;
+  --navbar-search-placeholder: #D2D2D2;
+  --navbar-search-icon: #ABABAB;
+  --navbar-dot-red: #EA1701;
+  --navbar-dot-yellow: #FEB002;
+  --navbar-dot-green: #02A004;
+  --navbar-notification-badge: #FC003C;
+  --navbar-dropdown-bg: #212230;
+  --navbar-border: #2C2D33;
+}
+
+/**
+ * Contenedor principal del Navbar
+ * Posición fija en la parte superior, después del sidebar
+ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 132px; /* Después del sidebar */
+  right: 0;
+  height: 70px;
+  background-color: var(--navbar-bg);
+  border-bottom: 1px solid var(--navbar-border);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+/**
+ * Contenedor interno del Navbar
+ * Layout horizontal con espaciado entre elementos
+ */
+.navbar-container {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+/**
+ * Dots decorativos (estilo macOS)
+ * Tres círculos de colores: rojo, amarillo, verde
+ */
+.navbar-dots {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.navbar-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.navbar-dot--red {
+  background-color: var(--navbar-dot-red);
+}
+
+.navbar-dot--yellow {
+  background-color: var(--navbar-dot-yellow);
+}
+
+.navbar-dot--green {
+  background-color: var(--navbar-dot-green);
+}
+
+/**
+ * Barra de búsqueda
+ * Ancho de 504px con fondo oscuro y border radius de 8px
+ */
+.navbar-search {
+  position: relative;
+  width: 504px;
+  height: 44px;
+  background-color: var(--navbar-search-bg);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.navbar-search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.navbar-search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 14.52px;
+}
+
+.navbar-search-input::placeholder {
+  color: var(--navbar-search-placeholder);
+}
+
+/**
+ * Dropdown de usuario
+ * Incluye notificación, foto de perfil y flecha
+ */
+.navbar-dropdown {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+/**
+ * Icono de notificación con badge
+ */
+.navbar-notification {
+  position: relative;
+  cursor: pointer;
+  width: 15px;
+  height: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-notification-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 6px;
+  height: 6px;
+  background-color: var(--navbar-notification-badge);
+  border-radius: 50%;
+}
+
+/**
+ * Foto de perfil circular
+ */
+.navbar-profile {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  width: 29px;
+  height: 29px;
+}
+
+.navbar-profile-image {
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+}
+
+/**
+ * Flecha del dropdown
+ */
+.navbar-dropdown-arrow {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 6px;
+  transition: transform 0.2s ease;
+}
+
+.navbar-dropdown-arrow:hover {
+  transform: translateY(2px);
+}
+
+/**
+ * Menú desplegable
+ */
+.navbar-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 200px;
+  background-color: var(--navbar-dropdown-bg);
+  border: 1px solid var(--navbar-border);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  padding: 0.5rem 0;
+  z-index: 1000;
+}
+
+.navbar-dropdown-item {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: transparent;
+  border: none;
+  color: white;
+  text-align: left;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-dropdown-item:hover {
+  background-color: rgba(169, 223, 216, 0.1);
+}
+
+.navbar-dropdown-item--header {
+  cursor: default;
+  color: #A9DFD8;
+}
+
+.navbar-dropdown-item--header:hover {
+  background: transparent;
+}
+
+.navbar-dropdown-divider {
+  height: 1px;
+  background-color: var(--navbar-border);
+  margin: 0.5rem 0;
+}
+
+/**
+ * Responsive - Ajuste para móviles
+ */
+@media (max-width: 768px) {
+  .navbar {
+    left: 0;
+    padding: 0 1rem;
+  }
+
+  .navbar-search {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .navbar-dots {
+    display: none;
+  }
+}

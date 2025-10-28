@@ -1,0 +1,146 @@
+/* Importar la fuente Inter desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Variables de colores exactas del diseño Figma */
+:root {
+  --sidebar-bg: #171821;
+  --sidebar-active-bg: #A9DFD8;
+  --sidebar-active-text: #171821;
+  --sidebar-inactive-text: #878889;
+  --sidebar-border: #2C2D33;
+  --sidebar-width: 132px;
+}
+
+/**
+ * Contenedor principal del sidebar
+ * Ancho fijo de 132px según diseño Figma
+ */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: var(--sidebar-width);
+  height: 100vh;
+  background-color: var(--sidebar-bg);
+  border-right: 1px solid var(--sidebar-border);
+  overflow-y: auto;
+  z-index: 1000;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/**
+ * Contenedor de navegación
+ * Padding top para espacio desde el borde superior
+ */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 10px;
+  gap: 0;
+}
+
+/**
+ * Item individual del menú
+ * Diseño según especificaciones de Figma
+ */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  padding: 10.5px 13px;
+  margin-bottom: 0;
+  text-decoration: none;
+  color: var(--sidebar-inactive-text);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 14.52px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  gap: 9px; /* Espaciado exacto entre icono y texto */
+  cursor: pointer;
+}
+
+/**
+ * Efecto hover para items inactivos
+ */
+.sidebar-item:hover:not(.sidebar-item--active) {
+  background-color: rgba(169, 223, 216, 0.1);
+}
+
+/**
+ * Item activo del menú
+ * Fondo teal (#A9DFD8) con texto negro
+ */
+.sidebar-item--active {
+  background-color: var(--sidebar-active-bg);
+  color: var(--sidebar-active-text);
+  font-weight: 600; /* SemiBold según Figma */
+}
+
+/**
+ * Icono del item del menú
+ * Tamaño 14x14px según Figma
+ */
+.sidebar-item__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.sidebar-item__icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+/**
+ * Texto del item del menú
+ */
+.sidebar-item__label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/**
+ * Item de Signout - posicionado al final
+ * con margen superior automático
+ */
+.sidebar-item--signout {
+  margin-top: auto;
+}
+
+/**
+ * Scrollbar personalizado para el sidebar
+ */
+.sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: var(--sidebar-inactive-text);
+  border-radius: 2px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: var(--sidebar-active-bg);
+}
+
+/**
+ * Responsive - Ocultar en móviles
+ */
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  .sidebar.sidebar--open {
+    transform: translateX(0);
+  }
+}

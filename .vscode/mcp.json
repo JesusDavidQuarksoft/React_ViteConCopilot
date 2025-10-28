@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "Figma-MCP-NET": {
+            "url": "http://localhost:54349/api/mcp",
+            "type": "http"
+        }
+    }
+}

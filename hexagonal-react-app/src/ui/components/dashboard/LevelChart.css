@@ -1,0 +1,66 @@
+.level-chart-container {
+  background-color: #212230;
+  border-radius: 10px;
+  padding: 14px;
+  flex: 1;
+  min-width: 407.41px;
+  height: 201px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.level-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.level-chart-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.level-chart-footer {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-top: 6px;
+  border-top: 0.5px solid rgba(255, 255, 255, 0.06);
+}
+
+.level-chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.level-chart-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.level-chart-indicator.volume {
+  background-color: #A9DFD8;
+}
+
+.level-chart-indicator.service {
+  background-color: #2B2B36;
+}
+
+.level-chart-label {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  color: #A1A1A1;
+}
+
+.level-chart-divider {
+  width: 0.5px;
+  height: 17px;
+  background-color: rgba(255, 255, 255, 0.18);
+}
